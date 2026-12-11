@@ -1,195 +1,76 @@
-/* Blog Page — Dollars Style */
+/* ==========================================================================
+   remsysc — Transmission Log (blog.html) Overrides
+   Inherits all tokens & primitives from style.css
+   ========================================================================== */
 
-.nav {
-  position: fixed;
-  top: 1.5rem;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  align-items: center;
-  gap: 2rem;
-  padding: 0.6rem 1.4rem;
-  background: rgba(18, 18, 20, 0.85);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 9999px;
-  z-index: 1000;
-}
-.nav-brand {
-  font-family: var(--font-heading, 'Geist', sans-serif);
-  font-size: 0.875rem;
-  font-weight: 700;
-  color: #ffffff;
-  text-decoration: none;
-}
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  list-style: none;
-}
-.nav-links a {
-  font-family: var(--font-body, 'Geist', sans-serif);
-  font-size: 0.825rem;
-  color: rgba(255, 255, 255, 0.7);
-  text-decoration: none;
-  font-weight: 500;
-  transition: color 0.2s;
-}
-.nav-links a:hover,
-.nav-links a.active {
-  color: #ffffff;
+.log-header-panel {
+  background-color: var(--surface-panel);
+  border: var(--border-panel) solid var(--border-ink);
+  box-shadow: var(--shadow-panel);
+  padding: var(--space-xl);
+  margin-bottom: var(--space-xl);
 }
 
-.footer {
-  text-align: center;
-  padding: 3rem 1.5rem;
-  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+.log-kicker {
+  font-family: var(--font-mono);
   font-size: 0.75rem;
-  color: rgba(255, 255, 255, 0.4);
-}
-
-.blog-hero {
-  padding: 10rem 2rem 2rem;
-  text-align: center;
-}
-
-.blog-hero .section-title {
-  font-family: var(--font-heading, 'Geist', monospace);
-  font-size: 2.5rem;
   font-weight: 700;
-  color: #ffffff;
-  letter-spacing: -0.02em;
-  margin-bottom: 0.5rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: var(--space-xs);
 }
 
-.blog-subtitle {
-  font-size: 0.85rem;
-  color: rgba(255, 255, 255, 0.6);
-  font-family: var(--font-mono, 'JetBrains Mono', monospace);
-  letter-spacing: 1px;
+.log-title {
+  font-family: var(--font-mono);
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin-bottom: var(--space-sm);
 }
 
-.blog-content {
-  min-height: 50vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding-top: 0;
+.log-subtitle {
+  color: var(--ink-secondary);
+  max-width: 56ch;
 }
 
-/* Dollars-style empty state — centered, minimal, like a password screen */
-.blog-empty {
-  text-align: center;
-  padding: 4rem 3rem;
-  max-width: 500px;
-  width: 100%;
-  border: 1px solid rgba(255, 255, 255, 0.05);
-  border-radius: 0;
-  background: transparent;
-}
-
-.blog-empty-icon {
-  font-family: 'Fira Code', monospace;
-  font-size: 1rem;
-  color: var(--text-muted);
-  margin-bottom: 2rem;
-  letter-spacing: 3px;
-}
-
-.blog-empty h2 {
-  font-family: 'Fira Code', monospace;
-  font-size: 1.5rem;
-  font-weight: 400;
-  color: var(--text-primary);
-  margin-bottom: 1rem;
-  letter-spacing: 2px;
-}
-
-.blog-empty p {
-  font-family: 'Fira Code', monospace;
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  letter-spacing: 1px;
-}
-
-/* Dollars-style divider */
-.blog-empty::after {
-  content: '________________________';
-  display: block;
-  margin-top: 2rem;
-  color: rgba(255, 255, 255, 0.1);
-  letter-spacing: 3px;
-}
-
-/* Nav active state */
-.nav-links a.active {
-  color: var(--text-primary);
-  position: relative;
-}
-
-.nav-links a.active::after {
-  content: '';
-  position: absolute;
-  bottom: -4px;
-  left: 0;
-  width: 100%;
-  height: 1px;
-  background: var(--text-primary);
-}
-
-/* Future blog posts — Dollars forum style */
-.blog-grid {
+.log-empty-panel {
+  background-color: var(--surface-panel);
+  border: var(--border-panel) solid var(--border-ink);
+  box-shadow: var(--shadow-panel);
+  padding: var(--space-2xl) var(--space-xl);
   display: flex;
   flex-direction: column;
-  gap: 0;
-  max-width: 700px;
-  margin: 0 auto;
+  align-items: flex-start;
+  gap: var(--space-md);
 }
 
-.blog-post {
-  display: block;
-  padding: 1.5rem 2rem;
-  text-decoration: none;
-  color: var(--text-primary);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-  transition: background 0.3s;
+.log-status-tag {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  background-color: var(--surface-inverse);
+  color: var(--ink-inverse);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
-.blog-post:first-child {
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
+.log-empty-heading {
+  font-family: var(--font-mono);
+  font-size: 1.25rem;
+  font-weight: 700;
 }
 
-.blog-post:hover {
-  background: rgba(255, 255, 255, 0.02);
+.log-empty-copy {
+  color: var(--ink-secondary);
+  max-width: 52ch;
 }
 
-.blog-post-date {
-  font-family: 'Fira Code', monospace;
-  font-size: 0.7rem;
-  color: var(--text-muted);
-  margin-bottom: 0.4rem;
-  letter-spacing: 1px;
-}
-
-.blog-post h3 {
-  font-family: 'Fira Code', monospace;
-  font-size: 1rem;
-  font-weight: 400;
-  margin-bottom: 0.3rem;
-  letter-spacing: 0.5px;
-}
-
-.blog-post p {
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  line-height: 1.5;
-  font-family: 'Fira Code', monospace;
-}
-
-/* Override nav brand to be a link */
-.nav-brand {
-  text-decoration: none;
-  color: var(--text-primary);
+@media (max-width: 768px) {
+  .log-header-panel,
+  .log-empty-panel {
+    padding: var(--space-lg);
+  }
 }
