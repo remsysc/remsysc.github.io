@@ -52,6 +52,11 @@
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --dur-fast: 150ms;
   --dur-base: 220ms;
+
+  /* Desktop Cursor Theme (FossaCursors) */
+  --cursor-default: url("assets/cursors/default.png") 4 4, auto;
+  --cursor-pointer: url("assets/cursors/pointer.png") 17 4, pointer;
+  --cursor-text: url("assets/cursors/text.png") 17 17, text;
 }
 
 /* Ink Mode (Inverted Monochrome Dark Theme) */
@@ -94,6 +99,7 @@ html {
   scroll-padding-top: calc(var(--header-height) + var(--space-lg));
   background-color: var(--surface-page);
   color: var(--ink-primary);
+  cursor: var(--cursor-default);
   -webkit-text-size-adjust: 100%;
 }
 
@@ -108,6 +114,7 @@ body {
   /* Subtle manga paper halftone dot grid */
   background-image: radial-gradient(var(--border-hairline) 0.75px, transparent 0.75px);
   background-size: 20px 20px;
+  cursor: var(--cursor-default);
   overflow-x: clip;
   transition: background-color var(--dur-base) var(--ease-out), color var(--dur-base) var(--ease-out);
 }
@@ -133,8 +140,20 @@ a {
   text-underline-offset: 3px;
 }
 
-button {
-  cursor: pointer;
+a,
+a *,
+button,
+button *,
+[role="button"],
+summary,
+label[for] {
+  cursor: var(--cursor-pointer);
+}
+
+input,
+textarea,
+code {
+  cursor: var(--cursor-text);
 }
 
 h1, h2, h3, h4, p, ul, ol, dl, dd, figure {
