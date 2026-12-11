@@ -3,1034 +3,772 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jeremiah Laza (@remsysc) | Tech Lead & Back-End Engineer</title>
-  <meta name="description" content="Jeremiah Laza (remsysc / Rem) — Co-Founder & Tech Lead at KNR Collective. Back-End Developer specializing in resilient APIs, server hardening, edge infrastructure, and auditing AI code for production.">
+  <title>Rem (@remsysc) — Developer Portfolio</title>
+  <meta name="description" content="Rem (remsysc / Jeremiah Laza) — Back-End & Systems Developer from the Philippines. Building Wayland desktop tools, Rust utilities, C++ overlays, and backend services.">
   <meta name="author" content="Jeremiah Laza">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://remsysc.knr-collective.workers.dev/">
 
-  <!-- Open Graph / Social Metadata -->
-  <meta property="og:title" content="Jeremiah Laza (@remsysc) | Tech Lead & Back-End Engineer">
-  <meta property="og:description" content="Jeremiah Laza (remsysc) — Engineering robust backend systems, edge deployments, and auditing AI-assisted code pipelines for production.">
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Rem (@remsysc) — Developer Portfolio">
+  <meta property="og:description" content="Rem (remsysc) — Not working atm. Building Wayland desktop tools, Rust utilities, and Guild Wars 2 addons.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://remsysc.knr-collective.workers.dev/">
-  <meta property="og:image" content="https://remsysc.knr-collective.workers.dev/assets/profile.webp">
+  <meta property="og:image" content="assets/banner.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:creator" content="@remsysc">
 
-  <!-- Structured Data / JSON-LD Entity Graph -->
+  <!-- Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Jeremiah Laza",
-    "alternateName": ["remsysc", "Rem", "Jeremiah 'Rem' Laza"],
-    "url": "https://remsysc.knr-collective.workers.dev/",
-    "image": "https://remsysc.knr-collective.workers.dev/assets/profile.webp",
-    "jobTitle": "Co-Founder & Tech Lead",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "KNR Collective",
-      "url": "https://knr-web.pages.dev/"
-    },
+    "alternateName": ["Rem", "remsysc"],
     "sameAs": [
       "https://github.com/remsysc",
       "https://www.linkedin.com/in/remsysc/",
+      "https://www.facebook.com/remsysc",
       "https://www.instagram.com/remsysc"
     ],
     "knowsAbout": [
-      "Back-End Engineering",
-      "API Architecture",
-      "Cloudflare Workers",
-      "Edge Infrastructure",
-      "Server Hardening",
-      "Systems Design"
+      "Laravel",
+      "Express",
+      "Spring Boot",
+      "PostgreSQL",
+      "Rust",
+      "C++",
+      "Wayland",
+      "GLSL"
     ]
   }
   </script>
 
-  <!-- Google Fonts & Resource Hints (Geist & JetBrains Mono) -->
+  <!-- Theme Boot (prevents flash before paint) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('remsysc-theme');
+        if (saved === 'ink') {
+          document.documentElement.setAttribute('data-theme', 'ink');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Fonts: JetBrains Mono + IBM Plex Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap">
-  <link rel="stylesheet" href="style.css?v=20261011-knr-retheme">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261212-manga">
 </head>
 <body>
-
-  <!-- Top Progress / Loading Line -->
-  <div id="page-loader" aria-hidden="true"></div>
-
-  <!-- Accessible Skip Link -->
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Floating Capsule Navigation -->
-  <header id="site-header" class="site-header">
-    <div class="header-inner section-container">
-      <nav class="nav-pill" aria-label="Primary navigation">
-        <a href="#main-content" class="wordmark" aria-label="Jeremiah Laza — Home">
-          <span>Jeremiah Laza</span>
-          <span class="wordmark-badge">REM</span>
-        </a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="Rem (remsysc) — Home">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-handle">remsysc</span>
+      </a>
 
-        <ul class="nav-list" role="list">
-          <li><a href="#venture" class="nav-link">Venture</a></li>
-          <li><a href="#capabilities" class="nav-link">Capabilities</a></li>
-          <li><a href="#arsenal" class="nav-link">Arsenal</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#journey" class="nav-link">Journey</a></li>
-          <li><a href="#principles" class="nav-link">Principles</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
+      <div class="header-controls">
+        <nav aria-label="Primary navigation">
+          <ul class="nav-list" role="list">
+            <li><a href="#profile" class="nav-link">Profile</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#stack" class="nav-link">Stack</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li><a href="blog.html" class="nav-link">Log</a></li>
+          </ul>
+        </nav>
 
-        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
-          <span class="hamburger-line"></span>
-          <span class="hamburger-line"></span>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Switch to Ink dark theme">
+          <svg id="theme-icon-ink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg id="theme-icon-paper" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <span class="theme-toggle-label" id="theme-toggle-label">Ink</span>
         </button>
-      </nav>
 
-      <!-- Expandable CTA Pill Button -->
-      <div class="cta-pills">
-        <a href="#contact" class="cta-btn" id="cta-btn" aria-label="Get in touch">
-          <span class="cta-icon">↗</span>
-          <span class="cta-text">Get in touch</span>
-        </a>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
       </div>
     </div>
 
-    <!-- Mobile Navigation Dropdown -->
     <div id="mobile-nav" class="mobile-nav" hidden>
       <nav aria-label="Mobile navigation">
-        <ul role="list">
-          <li><a href="#venture" class="mobile-nav-link">Venture</a></li>
-          <li><a href="#capabilities" class="mobile-nav-link">Capabilities</a></li>
-          <li><a href="#arsenal" class="mobile-nav-link">Arsenal</a></li>
-          <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
-          <li><a href="#journey" class="mobile-nav-link">Journey</a></li>
-          <li><a href="#principles" class="mobile-nav-link">Principles</a></li>
-          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
-          <li><a href="mailto:heremyas004@proton.me" class="mobile-nav-cta">Email Directly →</a></li>
+        <ul class="mobile-nav-list" role="list">
+          <li><a href="#profile" class="mobile-nav-link"><span>00 / Profile</span><span aria-hidden="true">→</span></a></li>
+          <li><a href="#projects" class="mobile-nav-link"><span>01 / Projects</span><span aria-hidden="true">→</span></a></li>
+          <li><a href="#stack" class="mobile-nav-link"><span>02 / Stack</span><span aria-hidden="true">→</span></a></li>
+          <li><a href="#contact" class="mobile-nav-link"><span>03 / Contact</span><span aria-hidden="true">→</span></a></li>
+          <li><a href="blog.html" class="mobile-nav-link"><span>04 / Log</span><span aria-hidden="true">→</span></a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <!-- Main Content Flow -->
   <main id="main-content" tabindex="-1">
+    <div id="top" class="container">
 
-    <!-- Hero Section (Dark, Cinematic & Technical) -->
-    <section class="hero" aria-labelledby="hero-headline">
-      <div class="section-container hero-inner">
-        
-        <!-- Left Hero Content -->
-        <div class="hero-content">
-          <div class="brand-pill" aria-hidden="true">
-            <span class="pill-text">Co-Founder &amp; Tech Lead @ KNR Collective</span>
-            <div class="pill-dots">
-              <span class="dot"></span>
-              <span class="dot"></span>
-              <span class="dot"></span>
+      <!-- Masthead: Stitched Manga Banner + GitHub README Spec Table -->
+      <section id="profile" class="masthead" aria-labelledby="profile-heading">
+        <figure class="banner-frame">
+          <picture>
+            <source type="image/webp" srcset="assets/banner.webp">
+            <img
+              src="assets/banner.png"
+              alt="Monochrome stitched manga panel collage banner for remsysc"
+              class="banner-img"
+              width="1800"
+              height="680"
+              fetchpriority="high"
+              decoding="async"
+            >
+          </picture>
+          <figcaption class="banner-caption">
+            <span>REMSYSC // README EDITION</span>
+            <span>PHILIPPINES · UTC+8</span>
+          </figcaption>
+        </figure>
+
+        <div class="profile-panel">
+          <div class="profile-header">
+            <div class="identity-block">
+              <div class="identity-title-row">
+                <h1 id="profile-heading" class="profile-name">Rem</h1>
+                <span class="profile-handle">remsysc</span>
+              </div>
+              <p class="profile-fullname">Jeremiah Laza</p>
+            </div>
+
+            <div class="status-pill" aria-label="Current availability status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Not working atm · Building open-source tools</span>
             </div>
           </div>
 
-          <h1 id="hero-headline" class="hero-headline">
-            <span class="hero-line">Architecting</span>
-            <span class="hero-line hero-line--bold">resilient backends.</span>
-          </h1>
+          <table class="spec-table" aria-label="Developer profile specification">
+            <tbody>
+              <tr class="spec-row">
+                <th scope="row" class="spec-key">Role</th>
+                <td class="spec-val"><strong>Not working atm</strong></td>
+              </tr>
+              <tr class="spec-row">
+                <th scope="row" class="spec-key">Status</th>
+                <td class="spec-val">
+                  Tinkering on Wayland desktop tools, Rust utilities, and Guild Wars 2 addons — open to backend &amp; systems work.
+                </td>
+              </tr>
+              <tr class="spec-row">
+                <th scope="row" class="spec-key">Stack</th>
+                <td class="spec-val">
+                  Laravel<span class="inline-sep" aria-hidden="true">·</span>Express<span class="inline-sep" aria-hidden="true">·</span>Spring Boot<span class="inline-sep" aria-hidden="true">·</span>PostgreSQL<span class="inline-sep" aria-hidden="true">·</span>Rust<span class="inline-sep" aria-hidden="true">·</span>C++<span class="inline-sep" aria-hidden="true">·</span>GLSL
+                </td>
+              </tr>
+              <tr class="spec-row">
+                <th scope="row" class="spec-key">Region</th>
+                <td class="spec-val">Philippines (UTC+8)</td>
+              </tr>
+              <tr class="spec-row">
+                <th scope="row" class="spec-key">Links</th>
+                <td class="spec-val">
+                  <div class="spec-links">
+                    <a href="https://github.com/remsysc" target="_blank" rel="noopener noreferrer" class="spec-link">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                      <span>GitHub</span>
+                    </a>
+                    <a href="mailto:heremyas004@proton.me" class="spec-link">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16"/><polyline points="22,6 12,13 2,6"/></svg>
+                      <span>Email</span>
+                    </a>
+                    <a href="https://discord.com/users/remsysc" target="_blank" rel="noopener noreferrer" class="spec-link">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                      <span>Discord</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/remsysc/" target="_blank" rel="noopener noreferrer" class="spec-link">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                      <span>LinkedIn</span>
+                    </a>
+                    <a href="https://www.facebook.com/remsysc" target="_blank" rel="noopener noreferrer" class="spec-link">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                      <span>Facebook</span>
+                    </a>
+                    <a href="https://www.instagram.com/remsysc" target="_blank" rel="noopener noreferrer" class="spec-link">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                      <span>Instagram</span>
+                    </a>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-          <p class="hero-sub">
-            I'm <strong>Jeremiah Laza</strong> (remsysc / Rem), leading technical execution at <strong>KNR Collective</strong>. Specializing in high-throughput API routing, server hardening against NPC technical baselines, edge infrastructure, and strict engineering audits over AI-assisted code.
-          </p>
+      <!-- Section 01: Recent GitHub Projects -->
+      <section id="projects" class="content-section" aria-labelledby="projects-heading">
+        <div class="section-bar">
+          <div class="section-heading-group">
+            <span class="section-index">01 / PROJECTS</span>
+            <h2 id="projects-heading" class="section-title">Recent on GitHub</h2>
+          </div>
+          <a href="https://github.com/remsysc?tab=repositories" target="_blank" rel="noopener noreferrer" class="section-meta-link">
+            <span>All repositories</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
 
-          <div class="hero-actions">
-            <a href="#contact" class="btn-primary">
-              Get in touch
+        <div class="filter-toolbar">
+          <div class="filter-group" role="group" aria-label="Filter projects by language or platform">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="rust" aria-pressed="false">Rust</button>
+            <button type="button" class="filter-btn" data-filter="cpp" aria-pressed="false">C++</button>
+            <button type="button" class="filter-btn" data-filter="wayland" aria-pressed="false">Wayland / GLSL</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web / TS</button>
+          </div>
+          <p id="filter-count" class="filter-count" aria-live="polite">Showing 6 of 6 repositories</p>
+        </div>
+
+        <div id="projects-grid" class="projects-grid">
+
+          <!-- 01: lun-audio-visualizer -->
+          <article class="project-panel" data-categories="wayland" data-project-id="lun-audio-visualizer">
+            <div class="project-panel-head">
+              <span class="project-lang"><span class="lang-square" aria-hidden="true"></span>GLSL · Quickshell</span>
+              <span class="project-updated">Dec 2026</span>
+            </div>
+            <div class="project-panel-body">
+              <h3 class="project-title">
+                <a href="https://github.com/remsysc/lun-audio-visualizer" target="_blank" rel="noopener noreferrer">lun-audio-visualizer</a>
+              </h3>
+              <p class="project-desc">
+                Configurable Wayland desktop audio visualizer overlay for Quickshell and Hyprland on <code>wlr-layer-shell</code>, with wallpaper-derived palettes, hot-reloading v2 JSON config, optional shader modules, and an MPRIS music card with synced LRCLIB lyrics.
+              </p>
+              <div class="tag-list" aria-label="Technologies">
+                <span class="tag">GLSL</span>
+                <span class="tag">Quickshell</span>
+                <span class="tag">QtQuick</span>
+                <span class="tag">CAVA</span>
+                <span class="tag">MIT</span>
+              </div>
+            </div>
+            <div class="project-panel-foot">
+              <div class="panel-actions">
+                <a href="https://github.com/remsysc/lun-audio-visualizer" target="_blank" rel="noopener noreferrer" class="action-link action-link--primary">
+                  <span>Source</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <button type="button" class="action-btn" data-inspect="lun-audio-visualizer">Specs</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02: waytrans -->
+          <article class="project-panel" data-categories="rust wayland" data-project-id="waytrans">
+            <div class="project-panel-head">
+              <span class="project-lang"><span class="lang-square" aria-hidden="true"></span>Rust · Wayland</span>
+              <span class="project-updated">Dec 2026</span>
+            </div>
+            <div class="project-panel-body">
+              <h3 class="project-title">
+                <a href="https://github.com/remsysc/waytrans" target="_blank" rel="noopener noreferrer">waytrans</a>
+              </h3>
+              <p class="project-desc">
+                Instant in-place screen OCR translator in Rust for Wayland desktops. Renders a click-through <code>zwlr_layer_shell_v1</code> HUD directly over Visual Novels, JRPGs, and manga using persistent <code>libtesseract</code> FFI, smart dialogue clustering, and local LLM or Google Translate backends.
+              </p>
+              <div class="tag-list" aria-label="Technologies">
+                <span class="tag">Rust</span>
+                <span class="tag">Wayland</span>
+                <span class="tag">Tesseract FFI</span>
+                <span class="tag">tiny-skia</span>
+                <span class="tag">MIT</span>
+              </div>
+            </div>
+            <div class="project-panel-foot">
+              <div class="panel-actions">
+                <a href="https://github.com/remsysc/waytrans" target="_blank" rel="noopener noreferrer" class="action-link action-link--primary">
+                  <span>Source</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <button type="button" class="action-btn" data-inspect="waytrans">Specs</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03: gw2-meta-helper -->
+          <article class="project-panel" data-categories="rust" data-project-id="gw2-meta-helper">
+            <div class="project-panel-head">
+              <span class="project-lang"><span class="lang-square" aria-hidden="true"></span>Rust · Nexus Addon</span>
+              <span class="project-updated">Dec 2026</span>
+            </div>
+            <div class="project-panel-body">
+              <h3 class="project-title">
+                <a href="https://github.com/remsysc/gw2-meta-helper" target="_blank" rel="noopener noreferrer">gw2-meta-helper</a>
+              </h3>
+              <p class="project-desc">
+                Raidcore Nexus addon for Guild Wars 2 tracking 78 meta events and world bosses across all expansions, featuring a Wiki-style UTC timeline, 5m/1m alert tray, automatic waypoint clipboard copy, and MumbleLink map suppression.
+              </p>
+              <div class="tag-list" aria-label="Technologies">
+                <span class="tag">Rust</span>
+                <span class="tag">Raidcore Nexus</span>
+                <span class="tag">ImGui</span>
+                <span class="tag">MumbleLink</span>
+              </div>
+            </div>
+            <div class="project-panel-foot">
+              <div class="panel-actions">
+                <a href="https://github.com/remsysc/gw2-meta-helper" target="_blank" rel="noopener noreferrer" class="action-link action-link--primary">
+                  <span>Source</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <button type="button" class="action-btn" data-inspect="gw2-meta-helper">Specs</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04: gw2-quest-helper -->
+          <article class="project-panel" data-categories="cpp" data-project-id="gw2-quest-helper">
+            <div class="project-panel-head">
+              <span class="project-lang"><span class="lang-square" aria-hidden="true"></span>C++ · DirectX 11</span>
+              <span class="project-updated">Dec 2026</span>
+            </div>
+            <div class="project-panel-body">
+              <h3 class="project-title">
+                <a href="https://github.com/remsysc/gw2-quest-helper" target="_blank" rel="noopener noreferrer">gw2-quest-helper</a>
+              </h3>
+              <p class="project-desc">
+                In-game Guild Wars 2 questline, collection, achievement, and Wiki waypoint tracker for Raidcore Nexus (<code>x64</code> DX11 overlay). Includes multi-stage roadmaps, auto-advance, resizable HUD, and cache-aware ArenaNet API sync.
+              </p>
+              <div class="tag-list" aria-label="Technologies">
+                <span class="tag">C++</span>
+                <span class="tag">DirectX 11</span>
+                <span class="tag">ImGui</span>
+                <span class="tag">GW2 API</span>
+              </div>
+            </div>
+            <div class="project-panel-foot">
+              <div class="panel-actions">
+                <a href="https://github.com/remsysc/gw2-quest-helper" target="_blank" rel="noopener noreferrer" class="action-link action-link--primary">
+                  <span>Source</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <button type="button" class="action-btn" data-inspect="gw2-quest-helper">Specs</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05: neetcode-submissions -->
+          <article class="project-panel" data-categories="web" data-project-id="neetcode-submissions">
+            <div class="project-panel-head">
+              <span class="project-lang"><span class="lang-square" aria-hidden="true"></span>TypeScript</span>
+              <span class="project-updated">Oct 2026</span>
+            </div>
+            <div class="project-panel-body">
+              <h3 class="project-title">
+                <a href="https://github.com/remsysc/neetcode-submissions" target="_blank" rel="noopener noreferrer">neetcode-submissions</a>
+              </h3>
+              <p class="project-desc">
+                Archive of algorithms and data structure solutions from NeetCode.io written in TypeScript, kept organized by pattern for ongoing practice and complexity review.
+              </p>
+              <div class="tag-list" aria-label="Technologies">
+                <span class="tag">TypeScript</span>
+                <span class="tag">Algorithms</span>
+                <span class="tag">DSA</span>
+              </div>
+            </div>
+            <div class="project-panel-foot">
+              <div class="panel-actions">
+                <a href="https://github.com/remsysc/neetcode-submissions" target="_blank" rel="noopener noreferrer" class="action-link action-link--primary">
+                  <span>Source</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06: awssbguc-web -->
+          <article class="project-panel" data-categories="web" data-project-id="awssbguc-web">
+            <div class="project-panel-head">
+              <span class="project-lang"><span class="lang-square" aria-hidden="true"></span>Web · Vercel</span>
+              <span class="project-updated">Sep 2026</span>
+            </div>
+            <div class="project-panel-body">
+              <h3 class="project-title">
+                <a href="https://github.com/remsysc/awssbguc-web" target="_blank" rel="noopener noreferrer">awssbguc-web</a>
+              </h3>
+              <p class="project-desc">
+                Community web application deployed on Vercel, built for fast static delivery and responsive browsing across desktop and mobile devices.
+              </p>
+              <div class="tag-list" aria-label="Technologies">
+                <span class="tag">Web</span>
+                <span class="tag">Vercel</span>
+              </div>
+            </div>
+            <div class="project-panel-foot">
+              <div class="panel-actions">
+                <a href="https://github.com/remsysc/awssbguc-web" target="_blank" rel="noopener noreferrer" class="action-link action-link--primary">
+                  <span>Source</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a href="https://awssbguc-web.vercel.app" target="_blank" rel="noopener noreferrer" class="action-link">
+                  <span>Live</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div id="projects-empty" class="empty-state" hidden>
+          <p>No repositories match this filter.</p>
+        </div>
+      </section>
+
+      <!-- Section 02: Technical Stack & Environment -->
+      <section id="stack" class="content-section" aria-labelledby="stack-heading">
+        <div class="section-bar">
+          <div class="section-heading-group">
+            <span class="section-index">02 / STACK</span>
+            <h2 id="stack-heading" class="section-title">Tools &amp; Environment</h2>
+          </div>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-panel">
+            <h3 class="stack-panel-title">Back-End &amp; Data</h3>
+            <ul class="stack-items" role="list">
+              <li class="stack-item"><span class="stack-item-name">Laravel</span><span class="stack-item-note">PHP / APIs</span></li>
+              <li class="stack-item"><span class="stack-item-name">Express</span><span class="stack-item-note">Node.js / TS</span></li>
+              <li class="stack-item"><span class="stack-item-name">Spring Boot</span><span class="stack-item-note">Java</span></li>
+              <li class="stack-item"><span class="stack-item-name">PostgreSQL</span><span class="stack-item-note">Relational DB</span></li>
+              <li class="stack-item"><span class="stack-item-name">Prisma &amp; Zod</span><span class="stack-item-note">Schema / Validation</span></li>
+            </ul>
+          </div>
+
+          <div class="stack-panel">
+            <h3 class="stack-panel-title">Systems &amp; Native</h3>
+            <ul class="stack-items" role="list">
+              <li class="stack-item"><span class="stack-item-name">Rust</span><span class="stack-item-note">Wayland / CLI / DLLs</span></li>
+              <li class="stack-item"><span class="stack-item-name">C++</span><span class="stack-item-note">DX11 / ImGui Addons</span></li>
+              <li class="stack-item"><span class="stack-item-name">GLSL &amp; QtQuick</span><span class="stack-item-note">Shaders / Overlays</span></li>
+              <li class="stack-item"><span class="stack-item-name">Wayland</span><span class="stack-item-note">wlr-layer-shell</span></li>
+              <li class="stack-item"><span class="stack-item-name">Python</span><span class="stack-item-note">Tooling / Scripts</span></li>
+            </ul>
+          </div>
+
+          <div class="stack-panel">
+            <h3 class="stack-panel-title">Daily Setup</h3>
+            <ul class="stack-items" role="list">
+              <li class="stack-item"><span class="stack-item-name">CachyOS Linux</span><span class="stack-item-note">Arch-based</span></li>
+              <li class="stack-item"><span class="stack-item-name">Hyprland</span><span class="stack-item-note">Wayland Compositor</span></li>
+              <li class="stack-item"><span class="stack-item-name">Quickshell</span><span class="stack-item-note">Desktop Shell</span></li>
+              <li class="stack-item"><span class="stack-item-name">Fish</span><span class="stack-item-note">Shell</span></li>
+              <li class="stack-item"><span class="stack-item-name">Git &amp; Docker</span><span class="stack-item-note">Workflow</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 03: Contact -->
+      <section id="contact" class="content-section" aria-labelledby="contact-heading">
+        <div class="section-bar">
+          <div class="section-heading-group">
+            <span class="section-index">03 / CONTACT</span>
+            <h2 id="contact-heading" class="section-title">Get in Touch</h2>
+          </div>
+        </div>
+
+        <div class="contact-panel">
+          <div>
+            <p class="contact-lead">
+              Not working atm and open to backend or systems engineering roles, collaborations, or chatting about Linux desktop tooling and Guild Wars 2 addons. Fastest way to reach me is email or Discord.
+            </p>
+            <div class="email-action-row">
+              <a href="mailto:heremyas004@proton.me" class="action-link action-link--primary">
+                <span>heremyas004@proton.me</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <button type="button" id="copy-email-btn" class="action-btn" data-email="heremyas004@proton.me">
+                Copy Email
+              </button>
+            </div>
+            <p id="copy-feedback" class="copy-feedback" aria-live="polite"></p>
+          </div>
+
+          <div class="contact-directory" aria-label="Social profiles">
+            <a href="https://github.com/remsysc" target="_blank" rel="noopener noreferrer" class="directory-row">
+              <span class="directory-label">GitHub</span>
+              <span class="directory-handle">@remsysc ↗</span>
             </a>
-            <a href="#projects" class="btn-secondary">
-              See my work ↓
+            <a href="https://discord.com/users/remsysc" target="_blank" rel="noopener noreferrer" class="directory-row">
+              <span class="directory-label">Discord</span>
+              <span class="directory-handle">remsysc ↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/remsysc/" target="_blank" rel="noopener noreferrer" class="directory-row">
+              <span class="directory-label">LinkedIn</span>
+              <span class="directory-handle">/in/remsysc ↗</span>
+            </a>
+            <a href="https://www.facebook.com/remsysc" target="_blank" rel="noopener noreferrer" class="directory-row">
+              <span class="directory-label">Facebook</span>
+              <span class="directory-handle">/remsysc ↗</span>
+            </a>
+            <a href="https://www.instagram.com/remsysc" target="_blank" rel="noopener noreferrer" class="directory-row">
+              <span class="directory-label">Instagram</span>
+              <span class="directory-handle">@remsysc ↗</span>
             </a>
           </div>
-
-          <div class="trust-line">
-            <span class="trust-item">OWASP &amp; NPC-Aligned</span>
-            <span class="trust-separator">•</span>
-            <span class="trust-item">Edge First</span>
-            <span class="trust-separator">•</span>
-            <span class="trust-item">100% Human-Audited Code</span>
-          </div>
         </div>
+      </section>
 
-        <!-- Right Visual: KNR-Styled Rem Dossier Card -->
-        <div class="hero-visual" aria-hidden="true">
-          <div class="hero-dossier-card">
-            <div class="dossier-top">
-              <div>
-                <div class="nickname-stamp">REM</div>
-                <span class="nickname-sub">@remsysc</span>
-              </div>
-              <div class="dossier-avatar-wrap">
-                <picture>
-                  <source type="image/avif" srcset="assets/profile-380w.avif 380w, assets/profile-560w.avif 560w" sizes="(max-width: 768px) 120px, 130px">
-                  <source type="image/webp" srcset="assets/profile-380w.webp 380w, assets/profile-560w.webp 560w" sizes="(max-width: 768px) 120px, 130px">
-                  <img src="assets/profile.webp" alt="Jeremiah Laza (Rem)" class="dossier-avatar-img" width="130" height="130" fetchpriority="high" decoding="async">
-                </picture>
-              </div>
-            </div>
-
-            <div class="dossier-info">
-              <h2 class="dossier-name">Jeremiah Laza</h2>
-
-              <div class="dossier-meta-grid">
-                <div class="dossier-meta-item">
-                  <span class="dossier-meta-label">Role</span>
-                  <span class="dossier-meta-val">Tech Lead &amp; Co-Founder</span>
-                </div>
-                <div class="dossier-meta-item">
-                  <span class="dossier-meta-label">Venture</span>
-                  <span class="dossier-meta-val">KNR Collective</span>
-                </div>
-                <div class="dossier-meta-item">
-                  <span class="dossier-meta-label">Specialization</span>
-                  <span class="dossier-meta-val">Architecture &amp; Security</span>
-                </div>
-                <div class="dossier-meta-item">
-                  <span class="dossier-meta-label">Region</span>
-                  <span class="dossier-meta-val">Philippines (UTC+8)</span>
-                </div>
-              </div>
-
-              <div class="dossier-links">
-                <a href="https://knr-web.pages.dev/" target="_blank" rel="noopener noreferrer" class="dossier-link">Company Site ↗</a>
-                <a href="https://github.com/remsysc" target="_blank" rel="noopener noreferrer" class="dossier-link">GitHub</a>
-                <a href="https://www.linkedin.com/in/remsysc/" target="_blank" rel="noopener noreferrer" class="dossier-link">LinkedIn</a>
-                <a href="mailto:heremyas004@proton.me" class="dossier-link">Email</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Section 01: Featured Venture (KNR Collective Spotlight) -->
-    <section id="venture" class="venture-section section-pad" aria-labelledby="venture-heading">
-      <div class="section-container">
-        <header class="section-header">
-          <div class="header-badge">01 / VENTURE</div>
-          <h2 id="venture-heading" class="section-title">KNR Collective</h2>
-          <p class="section-desc">
-            The engineering studio co-founded to build secure, reliable software and audit production systems.
-          </p>
-        </header>
-
-        <div class="venture-spotlight-card">
-          <div class="venture-hero-row">
-            <div class="venture-title-area">
-              <div class="venture-badges">
-                <span class="header-badge" style="margin-bottom: 0;">Featured Venture</span>
-                <span class="venture-live-badge">● Active Studio</span>
-              </div>
-              <h3 class="venture-name">KNR Collective</h3>
-              <p class="venture-tagline">"Software built by engineers, owned by you."</p>
-            </div>
-
-            <a href="https://knr-web.pages.dev/" target="_blank" rel="noopener noreferrer" class="venture-external-btn">
-              <span>Visit knr-web.pages.dev</span>
-              <span>↗</span>
-            </a>
-          </div>
-
-          <p class="venture-summary">
-            A software studio engineering client web applications, tools, and digital platforms. We bring together engineering precision, security auditing, and thoughtful architecture—ensuring client solutions are built to last, OWASP-aligned, and verifiable under real production workloads.
-          </p>
-
-          <!-- 4 Studio Pillars -->
-          <div class="pillars-grid">
-            <article class="pillar-card">
-              <div class="pillar-header">
-                <div class="pillar-icon-wrap" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
-                </div>
-                <h4 class="pillar-title">Backend Architecture</h4>
-              </div>
-              <p class="pillar-desc">
-                Relational database schema modeling, idempotent RESTful APIs, transactional integrity, and webhook gateways.
-              </p>
-            </article>
-
-            <article class="pillar-card">
-              <div class="pillar-header">
-                <div class="pillar-icon-wrap" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                </div>
-                <h4 class="pillar-title">Security &amp; Hardening</h4>
-              </div>
-              <p class="pillar-desc">
-                HTTP header hardening, zero-trust perimeter configurations, input sanitization, and compliance with NPC / DPA baselines.
-              </p>
-            </article>
-
-            <article class="pillar-card">
-              <div class="pillar-header">
-                <div class="pillar-icon-wrap" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-                </div>
-                <h4 class="pillar-title">Edge Infrastructure</h4>
-              </div>
-              <p class="pillar-desc">
-                Deploying serverless workers, static assets, and caching layers directly to the global edge for millisecond responses.
-              </p>
-            </article>
-
-            <article class="pillar-card">
-              <div class="pillar-header">
-                <div class="pillar-icon-wrap" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-                </div>
-                <h4 class="pillar-title">AI Code Gatekeeper</h4>
-              </div>
-              <p class="pillar-desc">
-                Human-gated code reviews auditing every AI-assisted pull request to eliminate phantom dependencies and security flaws.
-              </p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 02: Core Capabilities (Dashed Interactive Cards) -->
-    <section id="capabilities" class="capabilities-section section-pad" aria-labelledby="capabilities-heading">
-      <div class="section-container">
-        <header class="section-header">
-          <div class="header-badge">02 / CAPABILITIES</div>
-          <h2 id="capabilities-heading" class="section-title">Technical Capabilities</h2>
-          <p class="section-desc">
-            Core engineering strengths focused on architectural soundness, performance, and verifiable security.
-          </p>
-        </header>
-
-        <div class="capabilities-grid">
-          <article class="service-card">
-            <div>
-              <div class="card-top">
-                <span class="service-index">01</span>
-                <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-              </div>
-              <h3 class="service-title">API Systems &amp; Gateway Design</h3>
-              <p class="service-desc">
-                Structured RESTful endpoints and microservices with token-based authentication (Sanctum/JWT), strict schema validation, and transactional database boundaries.
-              </p>
-            </div>
-            <div class="service-tags">
-              <span class="service-tag">Express.js</span>
-              <span class="service-tag">Laravel</span>
-              <span class="service-tag">Spring Boot</span>
-              <span class="service-tag">PostgreSQL</span>
-            </div>
-          </article>
-
-          <article class="service-card">
-            <div>
-              <div class="card-top">
-                <span class="service-index">02</span>
-                <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-              </div>
-              <h3 class="service-title">Edge Infrastructure &amp; Cloud</h3>
-              <p class="service-desc">
-                Serverless execution, asset delivery pipelines, and edge proxying via Cloudflare Workers for sub-50ms latency and high availability with zero server overhead.
-              </p>
-            </div>
-            <div class="service-tags">
-              <span class="service-tag">Cloudflare Workers</span>
-              <span class="service-tag">Docker</span>
-              <span class="service-tag">Linux</span>
-              <span class="service-tag">Edge Caching</span>
-            </div>
-          </article>
-
-          <article class="service-card">
-            <div>
-              <div class="card-top">
-                <span class="service-index">03</span>
-                <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-              </div>
-              <h3 class="service-title">Security Auditing &amp; Hardening</h3>
-              <p class="service-desc">
-                Enforcing strict CSP and CORS policies, input sanitization, credential leak elimination, zero-trust network boundaries, and technical compliance with NPC baselines.
-              </p>
-            </div>
-            <div class="service-tags">
-              <span class="service-tag">Zero-Trust</span>
-              <span class="service-tag">NPC DPA Baselines</span>
-              <span class="service-tag">OWASP Top 10</span>
-              <span class="service-tag">Audit Logs</span>
-            </div>
-          </article>
-
-          <article class="service-card">
-            <div>
-              <div class="card-top">
-                <span class="service-index">04</span>
-                <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-              </div>
-              <h3 class="service-title">Code Review &amp; AI Auditing</h3>
-              <p class="service-desc">
-                Gatekeeping production codebases against hallucinated dependencies, subtle logic regressions, and concurrency traps introduced by automated tools.
-              </p>
-            </div>
-            <div class="service-tags">
-              <span class="service-tag">AST Verification</span>
-              <span class="service-tag">Dependency Vetting</span>
-              <span class="service-tag">Static Analysis</span>
-              <span class="service-tag">CI/CD Gates</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 03: Tech Stack Marquee (Pitch Black KNR Marquee) -->
-    <section id="arsenal" class="tech-stack-section" aria-labelledby="arsenal-heading">
-      <div class="section-container">
-        <div class="tech-header-center">
-          <div class="header-badge">03 / ARSENAL</div>
-          <h2 id="arsenal-heading" class="section-title">Technical Arsenal &amp; Tooling</h2>
-          <p class="section-desc">
-            Production-tested languages, runtimes, and databases utilized across client and personal platforms.
-          </p>
-        </div>
-      </div>
-
-      <!-- Marquee Ribbon 1 -->
-      <div class="marquee-container" aria-hidden="true">
-        <div class="marquee-track">
-          <!-- Item 1 -->
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 7h6l-2 10-2-10z"/><path d="M6 3h12l-1 18H7L6 3z"/></svg></span><span class="tech-name">TypeScript</span></div>
-          <!-- Item 2 -->
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><span class="tech-name">Node.js</span></div>
-          <!-- Item 3 -->
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="tech-name">Laravel</span></div>
-          <!-- Item 4 -->
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12a8 8 0 0 1 8-8V2.5"/><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20z"/><path d="M8 22l4-11 4 11"/></svg></span><span class="tech-name">Spring Boot</span></div>
-          <!-- Item 5 -->
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span><span class="tech-name">PostgreSQL</span></div>
-          <!-- Item 6 -->
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span class="tech-name">Cloudflare Workers</span></div>
-          <!-- Item 7 -->
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10h3m0 0V7m0 3v3m0-3h3m-3 0H7m3 0"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c1.7 0 3.2-.4 4.6-1.1.4-.2.8-.5 1.2-.8L22 18.5l-3.9-1.6C19.3 15.5 20 13.8 20 12c0-4.4-3.6-8-8-8z"/></svg></span><span class="tech-name">Docker</span></div>
-          <!-- Item 8 -->
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 10s3-3 3-8 4-5 9-5 9 0 9 5-3 8-3 8"/><path d="M22 14s-3 3-3 8-4 5-9 5-9 0-9-5 3-8 3-8"/></svg></span><span class="tech-name">Python</span></div>
-          <!-- Duplicate for seamless loop -->
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 7h6l-2 10-2-10z"/><path d="M6 3h12l-1 18H7L6 3z"/></svg></span><span class="tech-name">TypeScript</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><span class="tech-name">Node.js</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="tech-name">Laravel</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12a8 8 0 0 1 8-8V2.5"/><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20z"/><path d="M8 22l4-11 4 11"/></svg></span><span class="tech-name">Spring Boot</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span><span class="tech-name">PostgreSQL</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span class="tech-name">Cloudflare Workers</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10h3m0 0V7m0 3v3m0-3h3m-3 0H7m3 0"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c1.7 0 3.2-.4 4.6-1.1.4-.2.8-.5 1.2-.8L22 18.5l-3.9-1.6C19.3 15.5 20 13.8 20 12c0-4.4-3.6-8-8-8z"/></svg></span><span class="tech-name">Docker</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 10s3-3 3-8 4-5 9-5 9 0 9 5-3 8-3 8"/><path d="M22 14s-3 3-3 8-4 5-9 5-9 0-9-5 3-8 3-8"/></svg></span><span class="tech-name">Python</span></div>
-        </div>
-      </div>
-
-      <!-- Marquee Ribbon 2 (Reverse) -->
-      <div class="marquee-container" aria-hidden="true">
-        <div class="marquee-track reverse">
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span><span class="tech-name">Astro</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/></svg></span><span class="tech-name">Express</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span><span class="tech-name">Prisma ORM</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v6m0 6v6m11-7h-6m-6 0H1"/></svg></span><span class="tech-name">Redis</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></span><span class="tech-name">Linux CLI</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span><span class="tech-name">Neovim</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/></svg></span><span class="tech-name">Git CI/CD</span></div>
-          <!-- Duplicates -->
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span><span class="tech-name">Astro</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/></svg></span><span class="tech-name">Express</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span><span class="tech-name">Prisma ORM</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v6m0 6v6m11-7h-6m-6 0H1"/></svg></span><span class="tech-name">Redis</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></span><span class="tech-name">Linux CLI</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span><span class="tech-name">Neovim</span></div>
-          <div class="tech-item"><span class="tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/></svg></span><span class="tech-name">Git CI/CD</span></div>
-        </div>
-      </div>
-
-      <!-- Categorized Arsenal Grid -->
-      <div class="section-container">
-        <div class="stack-category-grid">
-          <div class="stack-card">
-            <h3 class="stack-card-title">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-              <span>Back-End &amp; Frameworks</span>
-            </h3>
-            <div class="stack-pill-wrap">
-              <span class="stack-pill">Laravel</span>
-              <span class="stack-pill">Express.js</span>
-              <span class="stack-pill">Spring Boot</span>
-              <span class="stack-pill">TypeScript</span>
-              <span class="stack-pill">PHP</span>
-              <span class="stack-pill">Java</span>
-              <span class="stack-pill">Python</span>
-            </div>
-          </div>
-
-          <div class="stack-card">
-            <h3 class="stack-card-title">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-              <span>Cloud, Edge &amp; DevOps</span>
-            </h3>
-            <div class="stack-pill-wrap">
-              <span class="stack-pill">Cloudflare Workers</span>
-              <span class="stack-pill">Cloudflare Pages</span>
-              <span class="stack-pill">Docker Compose</span>
-              <span class="stack-pill">Linux Administration</span>
-              <span class="stack-pill">GitHub CI Actions</span>
-            </div>
-          </div>
-
-          <div class="stack-card">
-            <h3 class="stack-card-title">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/></svg>
-              <span>Databases &amp; ORM</span>
-            </h3>
-            <div class="stack-pill-wrap">
-              <span class="stack-pill">PostgreSQL</span>
-              <span class="stack-pill">Prisma ORM</span>
-              <span class="stack-pill">Schema Modeling</span>
-              <span class="stack-pill">Migration Pipelines</span>
-              <span class="stack-pill">Query Optimization</span>
-            </div>
-          </div>
-
-          <div class="stack-card">
-            <h3 class="stack-card-title">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
-              <span>Environment &amp; Tooling</span>
-            </h3>
-            <div class="stack-pill-wrap">
-              <span class="stack-pill">Neovim</span>
-              <span class="stack-pill">Zsh / Bash</span>
-              <span class="stack-pill">Postman / Insomnia</span>
-              <span class="stack-pill">Wrangler CLI</span>
-              <span class="stack-pill">Vite</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 04: Featured Systems (Projects / Deliverables) -->
-    <section id="projects" class="projects-section section-pad" aria-labelledby="projects-heading">
-      <div class="section-container">
-        <header class="section-header">
-          <div class="header-badge">04 / DELIVERABLES</div>
-          <h2 id="projects-heading" class="section-title">Featured Systems &amp; Work</h2>
-          <p class="section-desc">
-            Production platforms and microservices showcasing architectural depth, edge scalability, and strict reliability.
-          </p>
-        </header>
-
-        <div class="projects-grid">
-          <!-- Flagship Venture Card: KNR Collective -->
-          <a href="https://knr-web.pages.dev/" target="_blank" rel="noopener noreferrer" class="project-card project-card-flagship">
-            <div>
-              <div class="project-top-row">
-                <span class="project-type-tag">Flagship Venture · Production Studio</span>
-                <span class="project-arrow" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </span>
-              </div>
-              <h3 class="project-title">KNR Collective — Digital Studio Platform</h3>
-              <p class="project-desc">
-                Production company website and inquiry intake system for KNR Collective. Engineered with modern static asset delivery, zero client-side bloat, and serverless form gateway handling.
-              </p>
-            </div>
-            <div class="project-tags">
-              <span class="project-tag">Astro</span>
-              <span class="project-tag">Cloudflare Pages</span>
-              <span class="project-tag">Serverless Gateway</span>
-              <span class="project-tag">Edge Routing</span>
-            </div>
-          </a>
-
-          <!-- Project 2: Doraemon's Pocket -->
-          <a href="https://github.com/remsysc/Doraemon-s-Pocket" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div>
-              <div class="project-top-row">
-                <span class="project-type-tag">Full-Stack Application</span>
-                <span class="project-arrow" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </span>
-              </div>
-              <h3 class="project-title">Doraemon's Pocket</h3>
-              <p class="project-desc">
-                Multi-tenant inventory management system with stock tracking, relational ledger audit logs, and Sanctum session authentication.
-              </p>
-            </div>
-            <div class="project-tags">
-              <span class="project-tag">Laravel API</span>
-              <span class="project-tag">React SPA</span>
-              <span class="project-tag">PostgreSQL</span>
-              <span class="project-tag">Docker Compose</span>
-            </div>
-          </a>
-
-          <!-- Project 3: bulagfaust-ts -->
-          <a href="https://github.com/remsysc/bulagfaust-ts" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div>
-              <div class="project-top-row">
-                <span class="project-type-tag">Backend Microservice</span>
-                <span class="project-arrow" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </span>
-              </div>
-              <h3 class="project-title">bulagfaust-ts (Blog Engine API)</h3>
-              <p class="project-desc">
-                Type-safe backend API with Prisma ORM migrations, role-based access control, schema validation middleware, and automated Docker provisioning.
-              </p>
-            </div>
-            <div class="project-tags">
-              <span class="project-tag">TypeScript</span>
-              <span class="project-tag">Express</span>
-              <span class="project-tag">Prisma ORM</span>
-              <span class="project-tag">PostgreSQL</span>
-            </div>
-          </a>
-
-          <!-- Project 4: BulagFaust (Spring Boot) -->
-          <a href="https://github.com/remsysc/BulagFaust" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div>
-              <div class="project-top-row">
-                <span class="project-type-tag">Enterprise Architecture</span>
-                <span class="project-arrow" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </span>
-              </div>
-              <h3 class="project-title">BulagFaust — Java Enterprise Edition</h3>
-              <p class="project-desc">
-                Enterprise blog and content backend developed with Spring Boot, structured with Data Transfer Objects (DTOs), service boundaries, and JPA repositories.
-              </p>
-            </div>
-            <div class="project-tags">
-              <span class="project-tag">Java</span>
-              <span class="project-tag">Spring Boot</span>
-              <span class="project-tag">Spring Data JPA</span>
-              <span class="project-tag">REST API</span>
-            </div>
-          </a>
-
-          <!-- Project 5: MoniTrack -->
-          <a href="https://github.com/remsysc/MoniTrack" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div>
-              <div class="project-top-row">
-                <span class="project-type-tag">Academic Thesis Project</span>
-                <span class="project-arrow" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </span>
-              </div>
-              <h3 class="project-title">MoniTrack</h3>
-              <p class="project-desc">
-                Foundational thesis project featuring server-side rendered data tables, relational models, and user role permission management.
-              </p>
-            </div>
-            <div class="project-tags">
-              <span class="project-tag">Python</span>
-              <span class="project-tag">Django</span>
-              <span class="project-tag">SQLite / PostgreSQL</span>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 05: Engineering Journey (Timeline / Process Style) -->
-    <section id="journey" class="journey-section section-pad" aria-labelledby="journey-heading">
-      <div class="section-container">
-        <header class="section-header">
-          <div class="header-badge">05 / TIMELINE</div>
-          <h2 id="journey-heading" class="section-title">Engineering Journey</h2>
-          <p class="section-desc">
-            Evolution from foundational academic thesis development to leading startup technical architecture.
-          </p>
-        </header>
-
-        <div class="timeline-track">
-          <!-- Step 1: Present -->
-          <article class="timeline-card" data-step="1">
-            <div class="step-node-center" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            </div>
-            <div class="timeline-header-row">
-              <span class="timeline-step-index">01</span>
-              <span class="timeline-step-timeframe">Present</span>
-            </div>
-            <h3 class="timeline-step-title">Co-Founder &amp; Tech Lead — KNR Collective</h3>
-            <p class="timeline-step-desc">
-              Leading architecture, security governance, and delivery pipelines for client software and web platforms. Enforcing pre-production AI code audits, edge deployments, and strict technical baselines.
-            </p>
-          </article>
-
-          <!-- Step 2: 3rd Year -->
-          <article class="timeline-card" data-step="2">
-            <div class="step-node-center" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            </div>
-            <div class="timeline-header-row">
-              <span class="timeline-step-index">02</span>
-              <span class="timeline-step-timeframe">3rd Year College</span>
-            </div>
-            <h3 class="timeline-step-title">Laravel, Express &amp; TypeScript Architecture</h3>
-            <p class="timeline-step-desc">
-              Deep focus on modern back-end frameworks, high-throughput REST APIs, relational database design with PostgreSQL &amp; Prisma, and containerized development workflows.
-            </p>
-          </article>
-
-          <!-- Step 3: 1st & 2nd Year -->
-          <article class="timeline-card" data-step="3">
-            <div class="step-node-center" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/></svg>
-            </div>
-            <div class="timeline-header-row">
-              <span class="timeline-step-index">03</span>
-              <span class="timeline-step-timeframe">1st &amp; 2nd Year</span>
-            </div>
-            <h3 class="timeline-step-title">Java &amp; Spring Boot Enterprise Systems</h3>
-            <p class="timeline-step-desc">
-              Solidified object-oriented principles, enterprise software design patterns, dependency injection, and RESTful service architectures with Spring Boot.
-            </p>
-          </article>
-
-          <!-- Step 4: Grade 12 -->
-          <article class="timeline-card" data-step="4">
-            <div class="step-node-center" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
-            </div>
-            <div class="timeline-header-row">
-              <span class="timeline-step-index">04</span>
-              <span class="timeline-step-timeframe">Grade 12</span>
-            </div>
-            <h3 class="timeline-step-title">Python &amp; Django Thesis System</h3>
-            <p class="timeline-step-desc">
-              Engineered first real-world production thesis project (MoniTrack) with Python and Django, establishing core competencies in database schemas and routing.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 06: Principles (Circular Principle Badges matching KNR) -->
-    <section id="principles" class="principles-section section-pad" aria-labelledby="principles-heading">
-      <div class="section-container">
-        <div class="principles-wrapper">
-          <div class="header-badge">06 / PRINCIPLES</div>
-          <h2 id="principles-heading" class="section-title">Engineering Principles</h2>
-          <p class="section-desc">
-            Core tenets governing how systems are architected, audited, and deployed.
-          </p>
-
-          <div class="principles-grid">
-            <div class="principle-circle" data-title="Security by Design" data-description="Treat security as a primary engineering requirement throughout development, not an afterthought.">
-              <div class="principle-icon-wrap" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              </div>
-              <h3 class="principle-title">Security by design</h3>
-            </div>
-
-            <div class="principle-circle" data-title="Code You Can Trust" data-description="Every line is reviewed, tested, and validated. Never ship AI-generated code without rigorous human engineering verification.">
-              <div class="principle-icon-wrap" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-              </div>
-              <h3 class="principle-title">Code you can trust</h3>
-            </div>
-
-            <div class="principle-circle" data-title="Built to Last" data-description="Clean architecture, maintainable schemas, and technical decisions based on long-term maintainability over hype.">
-              <div class="principle-icon-wrap" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-              </div>
-              <h3 class="principle-title">Built to last</h3>
-            </div>
-
-            <div class="principle-circle" data-title="Edge First" data-description="Sub-50ms latency and high resilience by executing workloads close to the client without cold starts or server bloat.">
-              <div class="principle-icon-wrap" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-              </div>
-              <h3 class="principle-title">Edge first</h3>
-            </div>
-          </div>
-
-          <!-- Tooltip Floating Element -->
-          <div class="tooltip" id="principle-tooltip" aria-hidden="true">
-            <div class="tooltip-content"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 07: Contact & Direct Inquiries -->
-    <section id="contact" class="contact-section section-pad" aria-labelledby="contact-heading">
-      <div class="section-container">
-        <header class="section-header">
-          <div class="header-badge">07 / CONTACT</div>
-          <h2 id="contact-heading" class="section-title">Get in touch</h2>
-          <p class="section-desc">
-            Whether you have a client project for KNR Collective, require technical consulting, or are looking for a dedicated back-end engineer.
-          </p>
-        </header>
-
-        <div class="contact-inner">
-          <!-- Interactive Contact Form -->
-          <div class="contact-form-wrap">
-            <form id="contact-form" class="contact-form" action="mailto:heremyas004@proton.me" method="GET" enctype="text/plain">
-              <div class="form-grid">
-                <div class="form-row">
-                  <label class="form-label" for="contact-name">Name <span class="required">*</span></label>
-                  <input type="text" id="contact-name" name="name" class="form-input" placeholder="Your name" required autocomplete="name">
-                </div>
-                <div class="form-row">
-                  <label class="form-label" for="contact-email">Email <span class="required">*</span></label>
-                  <input type="email" id="contact-email" name="email" class="form-input" placeholder="name@domain.com" required autocomplete="email">
-                </div>
-              </div>
-
-              <div class="form-row">
-                <label class="form-label" for="contact-subject">Inquiry Type</label>
-                <input type="text" id="contact-subject" name="subject" class="form-input" placeholder="e.g. KNR Collective Project / Backend Consulting">
-              </div>
-
-              <div class="form-row">
-                <label class="form-label" for="contact-message">Message <span class="required">*</span></label>
-                <textarea id="contact-message" name="body" class="form-input form-textarea" rows="5" placeholder="Tell me about your project, security requirements, or architectural needs..." required></textarea>
-              </div>
-
-              <div>
-                <button type="submit" class="form-submit">
-                  <span>Send inquiry ↗</span>
-                </button>
-              </div>
-            </form>
-          </div>
-
-          <!-- Direct Channels & Info Column -->
-          <div class="contact-info-col">
-            <div class="info-card">
-              <h3 class="info-title">Direct Channels</h3>
-              <ul class="info-list">
-                <li class="info-item">
-                  <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
-                  <div>
-                    <strong>Personal Email</strong><br>
-                    <a href="mailto:heremyas004@proton.me" class="meta-email-link">heremyas004@proton.me</a>
-                  </div>
-                </li>
-
-                <li class="info-item">
-                  <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span>
-                  <div>
-                    <strong>KNR Collective Studio</strong><br>
-                    <a href="mailto:knrcollective@proton.me" class="meta-email-link">knrcollective@proton.me</a>
-                  </div>
-                </li>
-
-                <li class="info-item">
-                  <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg></span>
-                  <div>
-                    <strong>GitHub</strong><br>
-                    <a href="https://github.com/remsysc" target="_blank" rel="noopener noreferrer" class="meta-email-link">github.com/remsysc</a>
-                  </div>
-                </li>
-
-                <li class="info-item">
-                  <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451c.979 0 1.778-.773 1.778-1.729V1.73C24 .774 23.205 0 22.225 0z"/></svg></span>
-                  <div>
-                    <strong>LinkedIn</strong><br>
-                    <a href="https://www.linkedin.com/in/remsysc/" target="_blank" rel="noopener noreferrer" class="meta-email-link">linkedin.com/in/remsysc</a>
-                  </div>
-                </li>
-              </ul>
-            </div>
-
-            <div class="contact-meta-card">
-              <span class="meta-label">Location &amp; Availability</span>
-              <p style="font-size: var(--text-sm); color: var(--text);">
-                Based in the Philippines (UTC+8). Available for technical architecture consulting, client projects via KNR Collective, and backend engineering inquiries.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
+    </div>
   </main>
 
-  <!-- Signature KNR Zipper Footer -->
   <footer class="site-footer">
-    <!-- Zipper Top Aesthetic -->
-    <div class="zipper-top" aria-hidden="true">
-      <div class="zipper-line">
-        <div class="zipper-teeth">
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-          <div class="tooth"></div>
-        </div>
-        <div class="zipper-slider">
-          <div class="slider-pull"></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="section-container">
-      <!-- Navigation Links Grid -->
-      <div class="footer-nav-grid">
-        <div class="footer-col">
-          <h3 class="footer-heading">Studio Venture</h3>
-          <ul class="footer-link-list" role="list">
-            <li><a href="https://knr-web.pages.dev/" target="_blank" rel="noopener noreferrer" class="footer-link">KNR Collective ↗</a></li>
-            <li><a href="https://knr-web.pages.dev/#services" target="_blank" rel="noopener noreferrer" class="footer-link">Studio Services</a></li>
-            <li><a href="https://knr-web.pages.dev/#team" target="_blank" rel="noopener noreferrer" class="footer-link">Collective Team</a></li>
-            <li><a href="https://knr-web.pages.dev/#contact" target="_blank" rel="noopener noreferrer" class="footer-link">Client Inquiries</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h3 class="footer-heading">Capabilities</h3>
-          <ul class="footer-link-list" role="list">
-            <li><a href="#capabilities" class="footer-link">API Gateway Design</a></li>
-            <li><a href="#capabilities" class="footer-link">Edge Infrastructure</a></li>
-            <li><a href="#capabilities" class="footer-link">Security Auditing</a></li>
-            <li><a href="#capabilities" class="footer-link">AI Code Gatekeeping</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h3 class="footer-heading">Featured Systems</h3>
-          <ul class="footer-link-list" role="list">
-            <li><a href="https://knr-web.pages.dev/" target="_blank" rel="noopener noreferrer" class="footer-link">KNR Platform</a></li>
-            <li><a href="https://github.com/remsysc/Doraemon-s-Pocket" target="_blank" rel="noopener noreferrer" class="footer-link">Doraemon's Pocket</a></li>
-            <li><a href="https://github.com/remsysc/bulagfaust-ts" target="_blank" rel="noopener noreferrer" class="footer-link">bulagfaust-ts</a></li>
-            <li><a href="https://github.com/remsysc/BulagFaust" target="_blank" rel="noopener noreferrer" class="footer-link">BulagFaust (Spring Boot)</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h3 class="footer-heading">Transmissions</h3>
-          <ul class="footer-link-list" role="list">
-            <li><a href="mailto:heremyas004@proton.me" class="footer-link">heremyas004@proton.me</a></li>
-            <li><a href="https://github.com/remsysc" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub Profile</a></li>
-            <li><a href="https://www.linkedin.com/in/remsysc/" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn Profile</a></li>
-            <li><a href="blog.html" class="footer-link">Blog &amp; Transmissions</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Bottom Status Row -->
-      <div class="footer-bottom-row">
-        <div>
-          <span>&copy; 2026 Jeremiah Laza. All rights reserved.</span>
-          <span style="margin-left: 8px;">·</span>
-          <span class="status-indicator-tag" style="margin-left: 8px;">
-            <span class="status-indicator-dot"></span>
-            <span>Systems Operational</span>
-          </span>
-        </div>
-
-        <button class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Scroll back to top">
-          Back to top ↑
-        </button>
+    <div class="container footer-inner">
+      <span>Rem (@remsysc) · Philippines</span>
+      <div class="footer-links">
+        <a href="https://github.com/remsysc" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+        <a href="blog.html" class="footer-link">Log</a>
+        <a href="#top" class="footer-link">Back to top ↑</a>
       </div>
     </div>
   </footer>
 
-  <!-- Scripts: Scroll Header, Tooltips, Loader & Mobile Menu -->
+  <!-- Native HTML <dialog> Project Spec Inspector -->
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head">
+      <h2 id="dialog-title" class="dialog-title">Project Specs</h2>
+      <button type="button" id="dialog-close" class="dialog-close" aria-label="Close project details">ESC</button>
+    </div>
+    <div class="dialog-body">
+      <p id="dialog-summary" class="dialog-summary"></p>
+      <ul id="dialog-points" class="dialog-points"></ul>
+    </div>
+    <div class="dialog-foot">
+      <span id="dialog-meta" class="project-updated"></span>
+      <a id="dialog-repo-link" href="https://github.com/remsysc" target="_blank" rel="noopener noreferrer" class="action-link action-link--primary">
+        <span>Open on GitHub</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </dialog>
+
   <script>
-    // Remove loader once page is loaded
-    window.addEventListener('load', () => {
-      const loader = document.getElementById('page-loader');
-      if (loader) {
-        loader.style.opacity = '0';
-        loader.style.transition = 'opacity 0.3s ease';
-        setTimeout(() => loader.remove(), 300);
-      }
-    });
+    (function () {
+      'use strict';
 
-    // Header Scroll Behavior (KNR expanding CTA pill)
-    function initHeaderScroll() {
-      const header = document.getElementById('site-header');
-      function onScroll() {
-        if (!header) return;
-        const scrolled = window.scrollY > 28;
-        header.classList.toggle('scrolled', scrolled);
-        header.classList.toggle('show-cta-text', scrolled);
-      }
-      window.addEventListener('scroll', onScroll, { passive: true });
-      onScroll();
-    }
-    document.addEventListener('DOMContentLoaded', initHeaderScroll);
+      var root = document.documentElement;
+      var themeBtn = document.getElementById('theme-toggle');
+      var themeLabel = document.getElementById('theme-toggle-label');
+      var iconInk = document.getElementById('theme-icon-ink');
+      var iconPaper = document.getElementById('theme-icon-paper');
 
-    // Mobile Navigation Toggle
-    const menuBtn = document.getElementById('mobile-menu-btn');
-    const mobileNav = document.getElementById('mobile-nav');
-    if (menuBtn && mobileNav) {
-      menuBtn.addEventListener('click', () => {
-        const isHidden = mobileNav.hidden;
-        mobileNav.hidden = !isHidden;
-        menuBtn.setAttribute('aria-expanded', String(isHidden));
+      function applyTheme(theme) {
+        var isInk = theme === 'ink';
+        if (isInk) {
+          root.setAttribute('data-theme', 'ink');
+        } else {
+          root.removeAttribute('data-theme');
+        }
+        themeBtn.setAttribute('aria-pressed', String(isInk));
+        themeBtn.setAttribute('aria-label', isInk ? 'Switch to Paper light theme' : 'Switch to Ink dark theme');
+        themeLabel.textContent = isInk ? 'Paper' : 'Ink';
+        iconInk.hidden = isInk;
+        iconPaper.hidden = !isInk;
+      }
+
+      applyTheme(root.getAttribute('data-theme') === 'ink' ? 'ink' : 'paper');
+
+      themeBtn.addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'ink' ? 'paper' : 'ink';
+        applyTheme(next);
+        try {
+          localStorage.setItem('remsysc-theme', next);
+        } catch (e) {}
       });
-      mobileNav.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-          mobileNav.hidden = true;
-          menuBtn.setAttribute('aria-expanded', 'false');
+
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var mobileNav = document.getElementById('mobile-nav');
+
+      function closeMobileNav() {
+        mobileNav.hidden = true;
+        mobileBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      mobileBtn.addEventListener('click', function () {
+        var open = mobileNav.hidden;
+        mobileNav.hidden = !open;
+        mobileBtn.setAttribute('aria-expanded', String(open));
+      });
+
+      mobileNav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMobileNav);
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !mobileNav.hidden) {
+          closeMobileNav();
+          mobileBtn.focus();
+        }
+      });
+
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var cards = document.querySelectorAll('.project-panel');
+      var countEl = document.getElementById('filter-count');
+      var emptyEl = document.getElementById('projects-empty');
+      var totalCount = cards.length;
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b === btn));
+          });
+
+          var visible = 0;
+          cards.forEach(function (card) {
+            var cats = (card.getAttribute('data-categories') || '').split(' ');
+            var match = filter === 'all' || cats.indexOf(filter) !== -1;
+            card.hidden = !match;
+            if (match) visible += 1;
+          });
+
+          countEl.textContent = 'Showing ' + visible + ' of ' + totalCount + ' repositories';
+          emptyEl.hidden = visible > 0;
         });
       });
-    }
 
-    // Interactive Principle Tooltips (KNR style)
-    document.addEventListener('DOMContentLoaded', () => {
-      const tooltip = document.getElementById('principle-tooltip');
-      const tooltipContent = tooltip?.querySelector('.tooltip-content');
-      const principles = document.querySelectorAll('.principle-circle');
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyFeedback = document.getElementById('copy-feedback');
+      var copyTimer = null;
 
-      if (tooltip && tooltipContent && principles.length > 0) {
-        principles.forEach(el => {
-          el.addEventListener('mouseenter', e => {
-            const desc = e.currentTarget.dataset.description;
-            if (desc) {
-              tooltipContent.textContent = desc;
-              tooltip.classList.add('visible');
-            }
+      copyBtn.addEventListener('click', function () {
+        var email = copyBtn.getAttribute('data-email');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(function () {
+            copyFeedback.textContent = 'Copied ' + email + ' to clipboard.';
+            clearTimeout(copyTimer);
+            copyTimer = setTimeout(function () { copyFeedback.textContent = ''; }, 3000);
+          }).catch(function () {
+            copyFeedback.textContent = email;
           });
-          el.addEventListener('mouseleave', () => {
-            tooltip.classList.remove('visible');
+        } else {
+          copyFeedback.textContent = email;
+        }
+      });
+
+      var PROJECT_SPECS = {
+        'lun-audio-visualizer': {
+          title: 'lun-audio-visualizer',
+          meta: 'GLSL · Quickshell · QtQuick · CAVA · MIT',
+          repo: 'https://github.com/remsysc/lun-audio-visualizer',
+          summary: 'Wayland desktop audio visualizer rendering on the wlr-layer-shell bottom layer beneath windows with automatic wallpaper color derivation.',
+          points: [
+            'Hot-reloads every module live from ~/.config/lun-visualizer/config.json (schema v2).',
+            'Optional shader modules: sky flare, floating 3D orb, drifting particles, top/bottom frequency bars.',
+            'Interactive MPRIS music card with synced LRCLIB lyrics and CLI subcommands (lun-visualizer module).'
+          ]
+        },
+        'waytrans': {
+          title: 'waytrans',
+          meta: 'Rust · Wayland · Tesseract FFI · MIT',
+          repo: 'https://github.com/remsysc/waytrans',
+          summary: 'Modular Rust Cargo workspace for instant in-place screen OCR translation on Wayland without temp files.',
+          points: [
+            'Click-through zwlr_layer_shell_v1 HUD rendered via tiny-skia and cosmic-text.',
+            'Persistent in-memory libtesseract FFI with horizontal/vertical Japanese OCR and dialogue clustering.',
+            'Supports Google Translate, local Ollama, Groq, OpenRouter, Gemini, persistent caching, and custom glossaries.'
+          ]
+        },
+        'gw2-meta-helper': {
+          title: 'gw2-meta-helper',
+          meta: 'Rust · Raidcore Nexus · ImGui',
+          repo: 'https://github.com/remsysc/gw2-meta-helper',
+          summary: 'Raidcore Nexus addon tracking Guild Wars 2 meta events and world bosses with UTC scheduling and MumbleLink awareness.',
+          points: [
+            'Built-in catalog of 78 Wiki-synced events across all expansions and Living World seasons.',
+            'Horizontal GW2 Wiki-style Timeline tab with live NOW line, -2h/+2h shifting, and right-click waypoint copy.',
+            '5m/1m alert tray, MumbleLink map suppression, and Daily/Weekly UTC reset sync.'
+          ]
+        },
+        'gw2-quest-helper': {
+          title: 'gw2-quest-helper',
+          meta: 'C++ · DirectX 11 · Raidcore Nexus',
+          repo: 'https://github.com/remsysc/gw2-quest-helper',
+          summary: 'In-game Guild Wars 2 questline, collection, achievement, and Wiki waypoint tracker built as an x64 DirectX 11 Raidcore Nexus addon.',
+          points: [
+            'Resolves multi-stage collections, Wiki navboxes, prerequisites, and Story Chapters with Auto-Advance.',
+            'Resizable ImGui HUD (0.75x–1.50x) with instant local step check-off and cache-aware ArenaNet API sync.',
+            'Coordinate-matched nearest waypoints and active-map priority filtering.'
+          ]
+        }
+      };
+
+      var dialog = document.getElementById('project-dialog');
+      var dialogTitle = document.getElementById('dialog-title');
+      var dialogSummary = document.getElementById('dialog-summary');
+      var dialogPoints = document.getElementById('dialog-points');
+      var dialogMeta = document.getElementById('dialog-meta');
+      var dialogRepoLink = document.getElementById('dialog-repo-link');
+      var dialogClose = document.getElementById('dialog-close');
+      var lastTrigger = null;
+
+      document.querySelectorAll('[data-inspect]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var id = btn.getAttribute('data-inspect');
+          var spec = PROJECT_SPECS[id];
+          if (!spec) return;
+
+          lastTrigger = btn;
+          dialogTitle.textContent = spec.title;
+          dialogSummary.textContent = spec.summary;
+          dialogMeta.textContent = spec.meta;
+          dialogRepoLink.href = spec.repo;
+          dialogPoints.innerHTML = '';
+          spec.points.forEach(function (pt) {
+            var li = document.createElement('li');
+            li.textContent = pt;
+            dialogPoints.appendChild(li);
           });
-          el.addEventListener('mousemove', e => {
-            if (tooltip.classList.contains('visible')) {
-              const x = e.clientX + 20;
-              const y = e.clientY - 12;
-              tooltip.style.left = `${x}px`;
-              tooltip.style.top = `${y}px`;
-            }
-          });
+
+          if (typeof dialog.showModal === 'function') {
+            dialog.showModal();
+          } else {
+            dialog.setAttribute('open', '');
+          }
         });
+      });
+
+      function closeDialog() {
+        if (typeof dialog.close === 'function') {
+          dialog.close();
+        } else {
+          dialog.removeAttribute('open');
+        }
+        if (lastTrigger) lastTrigger.focus();
       }
-    });
+
+      dialogClose.addEventListener('click', closeDialog);
+      dialog.addEventListener('click', function (e) {
+        if (e.target === dialog) closeDialog();
+      });
+    })();
   </script>
-
-  <!-- Cloudflare Web Analytics -->
-  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e163bb9cbf2c4e4dab72af9ec327b83e"}'></script>
-  <!-- End Cloudflare Web Analytics -->
-
 </body>
 </html>

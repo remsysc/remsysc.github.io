@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://remsysc.knr-collective.workers.dev/sitemap.xml

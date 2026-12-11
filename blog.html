@@ -3,142 +3,168 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Blog | Jeremiah Laza (@remsysc)</title>
-  <meta name="description" content="Technical transmissions, engineering notes, and backend development logs by Jeremiah Laza (remsysc / Rem).">
+  <title>Log | Rem (@remsysc)</title>
+  <meta name="description" content="Engineering notes and transmission log by Rem (remsysc / Jeremiah Laza).">
   <meta name="author" content="Jeremiah Laza">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://remsysc.knr-collective.workers.dev/blog.html">
-  <link rel="stylesheet" href="style.css?v=20261009-perf-opt">
-  <link rel="stylesheet" href="blog.css?v=20261009-perf-opt">
+
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('remsysc-theme') === 'ink') {
+          document.documentElement.setAttribute('data-theme', 'ink');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;700&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;700&display=swap" media="print" onload="this.media='all'">
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;700&display=swap">
-  </noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261212-manga">
+  <link rel="stylesheet" href="blog.css?v=20261212-manga">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Animated Background Blocks -->
-  <canvas id="bg-canvas"></canvas>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Rem (remsysc) — Home">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-handle">remsysc</span>
+      </a>
 
-  <!-- Navigation -->
-  <nav class="nav">
-    <a href="index.html" class="nav-brand">「 Rem 」</a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="blog.html" class="active">Blog</a></li>
-    </ul>
-  </nav>
+      <div class="header-controls">
+        <nav aria-label="Primary navigation">
+          <ul class="nav-list" role="list">
+            <li><a href="index.html#profile" class="nav-link">Profile</a></li>
+            <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+            <li><a href="index.html#stack" class="nav-link">Stack</a></li>
+            <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            <li><a href="blog.html" class="nav-link" aria-current="page">Log</a></li>
+          </ul>
+        </nav>
 
-  <!-- Blog Header -->
-  <section class="blog-hero">
-    <h1 class="section-title">DOLLARS</h1>
-    <p class="blog-subtitle">// transmission log</p>
-  </section>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Switch to Ink dark theme">
+          <svg id="theme-icon-ink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg id="theme-icon-paper" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <span class="theme-toggle-label" id="theme-toggle-label">Ink</span>
+        </button>
 
-  <!-- Empty State -->
-  <section class="section blog-content">
-    <div class="blog-empty">
-      <div class="blog-empty-icon">— STATUS —</div>
-      <h2>No transmissions</h2>
-      <p>The board is empty. First post incoming.</p>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
     </div>
-  </section>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <p>「 crafted with dedication 」</p>
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list" role="list">
+          <li><a href="index.html#profile" class="mobile-nav-link"><span>00 / Profile</span><span aria-hidden="true">→</span></a></li>
+          <li><a href="index.html#projects" class="mobile-nav-link"><span>01 / Projects</span><span aria-hidden="true">→</span></a></li>
+          <li><a href="index.html#stack" class="mobile-nav-link"><span>02 / Stack</span><span aria-hidden="true">→</span></a></li>
+          <li><a href="index.html#contact" class="mobile-nav-link"><span>03 / Contact</span><span aria-hidden="true">→</span></a></li>
+          <li><a href="blog.html" class="mobile-nav-link" aria-current="page"><span>04 / Log</span><span aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="container">
+      <section class="log-header-panel" aria-labelledby="log-heading">
+        <p class="log-kicker">04 / TRANSMISSION LOG</p>
+        <h1 id="log-heading" class="log-title">Notes &amp; Writeups</h1>
+        <p class="log-subtitle">
+          Occasional notes on Wayland tooling, Rust &amp; C++ tinkering, backend engineering, and Linux desktop setups.
+        </p>
+      </section>
+
+      <section class="log-empty-panel" aria-label="Log status">
+        <span class="log-status-tag">Status // Empty</span>
+        <h2 class="log-empty-heading">No entries published yet.</h2>
+        <p class="log-empty-copy">
+          First writeup incoming. In the meantime, recent code and changelogs live on GitHub.
+        </p>
+        <div class="panel-actions">
+          <a href="index.html#projects" class="action-link action-link--primary">
+            <span>View Projects</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="https://github.com/remsysc" target="_blank" rel="noopener noreferrer" class="action-link">
+            <span>GitHub</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Rem (@remsysc) · Philippines</span>
+      <div class="footer-links">
+        <a href="index.html" class="footer-link">Home</a>
+        <a href="https://github.com/remsysc" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+      </div>
+    </div>
   </footer>
 
   <script>
-    const canvas = document.getElementById('bg-canvas');
-    const ctx = canvas.getContext('2d');
+    (function () {
+      'use strict';
+      var root = document.documentElement;
+      var themeBtn = document.getElementById('theme-toggle');
+      var themeLabel = document.getElementById('theme-toggle-label');
+      var iconInk = document.getElementById('theme-icon-ink');
+      var iconPaper = document.getElementById('theme-icon-paper');
 
-    function resize() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-    }
-
-    resize();
-    window.addEventListener('resize', resize);
-
-    const blocks = [];
-    const blockCount = 25;
-    const glyphs = [];
-    const glyphCount = 15;
-    const jpChars = 'アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン';
-
-    for (let i = 0; i < blockCount; i++) {
-      blocks.push({
-        x: Math.random() * window.innerWidth,
-        y: Math.random() * window.innerHeight,
-        size: Math.random() * 20 + 8,
-        speed: Math.random() * 0.3 + 0.1,
-        opacity: Math.random() * 0.12 + 0.05,
-        drift: Math.random() * 0.5 - 0.25
-      });
-    }
-
-    for (let i = 0; i < glyphCount; i++) {
-      glyphs.push({
-        x: Math.random() * window.innerWidth,
-        y: Math.random() * window.innerHeight,
-        char: jpChars[Math.floor(Math.random() * jpChars.length)],
-        size: Math.random() * 14 + 10,
-        speed: Math.random() * 0.25 + 0.08,
-        opacity: Math.random() * 0.1 + 0.04,
-        drift: Math.random() * 0.4 - 0.2
-      });
-    }
-
-    function animate() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-      blocks.forEach(block => {
-        ctx.fillStyle = `rgba(88, 166, 255, ${block.opacity})`;
-        ctx.fillRect(block.x, block.y, block.size, block.size);
-
-        block.y -= block.speed;
-        block.x += block.drift;
-
-        if (block.y + block.size < 0) {
-          block.y = canvas.height + block.size;
-          block.x = Math.random() * canvas.width;
+      function applyTheme(theme) {
+        var isInk = theme === 'ink';
+        if (isInk) {
+          root.setAttribute('data-theme', 'ink');
+        } else {
+          root.removeAttribute('data-theme');
         }
+        themeBtn.setAttribute('aria-pressed', String(isInk));
+        themeBtn.setAttribute('aria-label', isInk ? 'Switch to Paper light theme' : 'Switch to Ink dark theme');
+        themeLabel.textContent = isInk ? 'Paper' : 'Ink';
+        iconInk.hidden = isInk;
+        iconPaper.hidden = !isInk;
+      }
 
-        if (block.x < -block.size) block.x = canvas.width;
-        if (block.x > canvas.width) block.x = -block.size;
+      applyTheme(root.getAttribute('data-theme') === 'ink' ? 'ink' : 'paper');
+
+      themeBtn.addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'ink' ? 'paper' : 'ink';
+        applyTheme(next);
+        try { localStorage.setItem('remsysc-theme', next); } catch (e) {}
       });
 
-      glyphs.forEach(glyph => {
-        ctx.font = `${glyph.size}px "Fira Code", monospace`;
-        ctx.fillStyle = `rgba(255, 110, 150, ${glyph.opacity})`;
-        ctx.fillText(glyph.char, glyph.x, glyph.y);
-
-        glyph.y -= glyph.speed;
-        glyph.x += glyph.drift;
-
-        if (glyph.y < 0) {
-          glyph.y = canvas.height + glyph.size;
-          glyph.x = Math.random() * canvas.width;
-          glyph.char = jpChars[Math.floor(Math.random() * jpChars.length)];
-        }
-
-        if (glyph.x < -glyph.size) glyph.x = canvas.width;
-        if (glyph.x > canvas.width) glyph.x = -glyph.size;
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var mobileNav = document.getElementById('mobile-nav');
+      mobileBtn.addEventListener('click', function () {
+        var open = mobileNav.hidden;
+        mobileNav.hidden = !open;
+        mobileBtn.setAttribute('aria-expanded', String(open));
       });
-
-      requestAnimationFrame(animate);
-    }
-
-    animate();
+    })();
   </script>
-
-  <!-- Cloudflare Web Analytics -->
-  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e163bb9cbf2c4e4dab72af9ec327b83e"}'></script>
-  <!-- End Cloudflare Web Analytics -->
-
 </body>
 </html>
